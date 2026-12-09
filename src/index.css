@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@font-face {
+    font-family: "digikala";
+    src: url('/fonts/digikala-variable.26clo6kef3v8o.woff2') format('woff');
+    font-style: normal;
+}
+@theme{
+    --font-digikala:"digikala"
+}
+@layer base{
+    html,body{
+        font-family:var(--font-digikala)
+    }
+}
