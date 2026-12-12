@@ -14,3 +14,8 @@ export interface desktopMenu{
     icon:string;
     subMenu:{id:string;title:string;items:{id:string;title:string}[]}[]
 }
+export interface HomePageBanner{
+    id:string;
+    bannerTitle:string;
+    image:string;
+}

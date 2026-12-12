@@ -14,3 +14,17 @@
         font-family:var(--font-digikala)
     }
 }
+@layer components{
+    .banner-swiper .swiper-button-prev , .banner-swiper .swiper-button-next{
+        @apply bg-white p-3 rounded-full w-10! h-10!
+    } 
+    .banner-swiper .swiper-button-prev svg , .banner-swiper .swiper-button-next svg{
+        @apply text-black! 
+    } 
+    .banner-swiper .swiper-pagination .swiper-pagination-bullet-active{
+        @apply bg-black!
+    }
+    .swiper-button-disabled{
+        @apply opacity-0!
+    }
+}

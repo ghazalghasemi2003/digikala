@@ -724,5 +724,149 @@
       "title": "دیجی استایل",
       "icon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Cpath d='M311 905c132 31 270 31 402 0 1-1 1-1 1-1 48-13 82-55 86-103l0-10v-211l113-27c20-4 36-17 47-34 10-17 13-37 8-57l-55-221c-15-59-55-108-110-134l-72-34c-21-10-43-16-66-18 0-1-1-1-2-1-6 0-12-1-19-1h-264c-30 0-60 7-87 20l-72 34c-55 26-95 75-110 134l-55 221c-5 20-2 40 8 57 11 17 27 30 47 34l113 27v211c-1 53 35 99 86 113 0 0 0 0 1 1zM490 181c-25 0-50-10-67-27-11-11-18-23-23-37h224c-5 14-12 26-23 37-17 17-42 27-67 27h-44zM698 842c-122 29-250 29-372 0-23-6-38-27-38-50v-365c0-18-14-32-32-32-18 0-32 14-32 32v87l-98-23c-3-1-6-3-7-5-2-2-2-5-1-8l55-221c10-41 38-74 75-92l72-34c5-3 10-5 15-6 7 27 22 53 42 74 30 30 71 46 113 46h44c42 0 83-16 113-46 20-21 35-47 42-74 5 1 10 3 15 6l72 34c37 18 65 51 75 92l55 221c1 3 1 6-1 8-1 2-4 4-7 5l-98 23v-87c0-18-14-32-32-32-18 0-32 14-32 32v122c-1 4-1 7 0 11v232c0 23-15 44-38 50z'/%3E%3C/svg%3E"
     }
+  ],
+  "homePageDesktopBanner":[
+    {
+      "id":"1",
+      "bannerTitle":"یلدا با ماشین زمان",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/593688a898a99e2313eb7aea9c625df69e964ab5_1797072219.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"2",
+      "bannerTitle":"تا 300 میلیون وام آنی",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/4f31a33c022faa9761e069ca7ec18874736bdd3d_1796481721.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"3",
+      "bannerTitle":"طلای یلدایی",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/deb945d64ba2e783a4a1a66dfa287195770ce855_1797057303.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"4",
+      "bannerTitle":"وسایل شب یلدا",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/645c843d450a1b39fa5f7e9af15e5815c1a2b907_1797066372.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"5",
+      "bannerTitle":"استایل یلدایی",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/edb6a5170d7604ead4e50bea8c92a6045df6f9f6_1797060516.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"6",
+      "bannerTitle":"ابزار حرفه ای ها",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/545dec72e9e3ae5a300b2ff05328eea5e1df314d_1796205345.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"7",
+      "bannerTitle":"پارتنرشیپ-پاکشو",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/56b398b5626590c6a9ffc9212b4c3851cd8d16d0_1796805797.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"8",
+      "bannerTitle":"پارتنرشیپ-پت",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/ceac0fd0f53a03fd9a2cbd6c796e6a8097fc5c74_1796797118.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"9",
+      "bannerTitle":"لپ تاپ مناسبتو پیدا کن",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/b8a490b424d6c2b9fdbff100b0563b28623f0af1_1769930105.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"10",
+      "bannerTitle":"چک لیست پاییز",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/f009bdbfbdfc2e3c01873bd5ea4d6610578b0d9c_1796191682.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"11",
+      "bannerTitle":"پارتنرشیپ-hpv",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/23037f84e367370d058a5aea4f025a8505208715_1796193001.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"12",
+      "bannerTitle":"پارتنرشیپ-اکت",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/bdb79a1fd5f962dda920c00a0a103a4a6bee1def_1796798041.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"13",
+      "bannerTitle":"پارتنرشیپ-سیگنال",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/69963f2967c62ab08ea92c1819fbfcd0d5c2d118_1796797293.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"14",
+      "bannerTitle":"پارتنرشیپ-پدیده",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/fa09a43a114abcea74124bac2ac45323238adbe2_1796797398.jpg?x-oss-process=image/quality,q_80/format,webp"
+    }
+  ],
+  "homePageMobileBanner":[
+    {
+      "id":"1",
+      "bannerTitle":"یلدا با ماشین زمان",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/b74da7f3e3e2b87e0e1d3045a3525c3327741cd5_1797058870.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"2",
+      "bannerTitle":"تا 300 میلیون وام آنی",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/0224f2a87e6d91606b64ec7ab27395d08370ec9d_1796481721.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"3",
+      "bannerTitle":"طلای یلدایی",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/626f13dc1c5881b9870648fa3bd9d353199dc6b9_1797057304.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"4",
+      "bannerTitle":"وسایل شب یلدا",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/61c240a8cf06d9450ebeb47101a83de7b109f875_1797066372.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"5",
+      "bannerTitle":"استایل یلدایی",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/43933b6019c8360dba1f56d9bf91c2f702c555f2_1797060517.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"6",
+      "bannerTitle":"ابزار حرفه ای ها",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/62d00e377fcb224c65b3187dc26a2616d4c9d0bd_1796205345.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"7",
+      "bannerTitle":"پارتنرشیپ-پاکشو",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/73f99fb8d24d9f5629db73ef8a4bd683d59fe4d4_1796805797.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"8",
+      "bannerTitle":"پارتنرشیپ-پت",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/e97c3f2800fb161669e560d9b7a04c4f0470edc2_1796797118.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"9",
+      "bannerTitle":"لپ تاپ مناسبتو پیدا کن",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/6fec2d1577337d836eef5f077e09086f9f61faff_1769930105.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"10",
+      "bannerTitle":"چک لیست پاییز",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/77320a42d0db2749da2e262e8dfd8e2ae1e0be74_1796191682.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"11",
+      "bannerTitle":"پارتنرشیپ-hpv",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/e72f155358f87e7a2f60141dae3b39fd8a97ab50_1796193001.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"12",
+      "bannerTitle":"پذیرایی یلدایی",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/d56b5a96c58a2212042600fdbfac2e1f6b0ff890_1797066672.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"13",
+      "bannerTitle":"سرگرمی یلدایی",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/86b31a7d5a31e8e2679bc294c16050bfb3c2c711_1797068017.jpg?x-oss-process=image/quality,q_80/format,webp"
+    },
+    {
+      "id":"14",
+      "bannerTitle":"پارتنرشیپ-پدیده",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/3fb7613c0f5f0850cea99ac9ce7c49e592093b3d_1796797398.jpg?x-oss-process=image/quality,q_80/format,webp"
+    }
   ]
 }
