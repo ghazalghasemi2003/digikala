@@ -1,5 +1,10 @@
+import Header from "../Header/Header";
+
 const App = () => {
-    return ( <div className=""></div> );
+    return ( 
+    <>
+        <Header/>
+    </> );
 }
  
 export default App;

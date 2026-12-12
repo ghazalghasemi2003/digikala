@@ -1,0 +1,16 @@
+export interface mobileMenuItem {
+    id: string;
+    title: string | null;
+    image: string;
+}
+export interface desktopNavigation{
+    id:string;
+    title:string;
+    icon:string|null;
+}
+export interface desktopMenu{
+    id:string;
+    title:string;
+    icon:string;
+    subMenu:{id:string;title:string;items:{id:string;title:string}[]}[]
+}
