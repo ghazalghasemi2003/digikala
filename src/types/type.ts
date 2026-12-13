@@ -19,3 +19,10 @@ export interface HomePageBanner{
     bannerTitle:string;
     image:string;
 }
+export interface Products{
+    id:string;
+    productImage:string;
+    productTitle:string;
+    oldPrice:number;
+    discount:number;
+}

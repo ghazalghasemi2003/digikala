@@ -868,5 +868,77 @@
       "bannerTitle":"پارتنرشیپ-پدیده",
       "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/3fb7613c0f5f0850cea99ac9ce7c49e592093b3d_1796797398.jpg?x-oss-process=image/quality,q_80/format,webp"
     }
+  ],
+  "wonderfulProducts":[
+    {
+      "id":"1",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/684ca3df0058b518c667e5d2964b4419bfcbb3f3_1785050958.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
+      "productTitle":"ماشین لباسشویی 12 کیلوگرم اتوماتیک دوو مدل DW-T1223",
+      "oldPrice":99000000,
+      "discount":32
+    },
+    {
+      "id":"2",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/5411bdb760d1835d9732afb5a809c29955f41750_1677063287.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
+      "productTitle":"کارواش فورد مدل FPWE F2.1",
+      "oldPrice":34963300,
+      "discount":33
+    },
+    {
+      "id":"3",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/8ff4890bd81f75b02895e1e117d0c8d2228042a2_1724167365.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
+      "productTitle":"کارواش وی تولز مدل VT1508",
+      "oldPrice":26126000,
+      "discount":33
+    },
+    {
+      "id":"4",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/09508a2004926ab6ba5c1e7598e5428ac52ff729_1787419336.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productTitle":"ساندبار بی‌سیم شیائومی مدل 2.0ch",
+      "oldPrice":13200000,
+      "discount":38
+    },
+    {
+      "id":"5",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/7e265f737588dcfbef05fd06744ee0fe319c0b1c_1795173648.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productTitle":"دریل پیچ گوشتی شارژی براشلس10 میلیمتری 24 ولت طرح ماکیتا مدل 2109  مجموعه 28 عددی",
+      "oldPrice":20000000,
+      "discount":59
+    },
+    {
+      "id":"6",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/f77f04c1042f1d921ab90e8a533370734c03b083_1794230234.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productTitle":"نیم بوت مردانه کروماکی مدل KM351",
+      "oldPrice":7000000,
+      "discount":58
+    },
+    {
+      "id":"7",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/73c92850952635a94f2055aea2341195d1f15876_1790962665.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productTitle":"کارواش برقی ۲۸۰ بار ۳۸۰۰ وات با موتور دینامی دلیکس کد BS3800W با حداکثر دبی ۱۰ لیتر در دقیقه دارای دیمر جهت تنظیم فشار",
+      "oldPrice":49683290,
+      "discount":55
+    },
+    {
+      "id":"8",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/a7a58a66ab8d33de340a4d301cc0ca6dc49aa9db_1754243586.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productTitle":"دریل بتن کن رونیکس کد 2701 ",
+      "oldPrice":20980000,
+      "discount":36
+    },
+    {
+      "id":"9",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/6df82626780f13e0f26865f444980dac98fc8962_1794824909.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productTitle":"روغن موتور خودرو توتال انرژی مدل Quartz 9000 Future FGC 5W-30 SP حجم 4 لیتر",
+      "oldPrice":16500000,
+      "discount":34
+    },
+    {
+      "id":"10",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/bcee69702ef89092ca1c474353624668a5c021b9_1781099313.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productTitle":"محلول خوراکی لیکلاژ - 40 میلی لیتر بسته 10 عددی",
+      "oldPrice":2596000,
+      "discount":40
+    }
   ]
 }

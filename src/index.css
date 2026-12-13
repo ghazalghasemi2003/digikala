@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @plugin "daisyui";
-
+:root{
+    --color-red:#ed1944
+}
 @font-face {
     font-family: "digikala";
     src: url('/fonts/digikala-variable.26clo6kef3v8o.woff2') format('woff');
