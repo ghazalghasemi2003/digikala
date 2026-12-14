@@ -34,3 +34,8 @@ export interface DigikalaServicesType{
     digikalaTeamService:boolean;
     digikalaSpecificServices:boolean;
 }
+export interface DigikalaAdvertisments{
+    id:string;
+    advertisementImage:string;
+    advertismentTitle:string;
+}

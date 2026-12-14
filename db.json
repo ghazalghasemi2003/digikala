@@ -1078,5 +1078,47 @@
       "digikalaTeamService":true,
       "digikalaSpecificServices":false
     }
+  ],
+  "advertisement":[
+    {
+      "id":"1",
+      "advertisementImage":"https://dkstatics-public.digikala.com/digikala-adservice-banners/94a79376fcdc03dfb248b189076b495706ad648f_1767786523.gif?x-oss-process=image/format,webp",
+      "advertismentTitle":"بهترین های موبایل و تبلت"
+    },
+    {
+      "id":"2",
+      "advertisementImage":"https://dkstatics-public.digikala.com/digikala-adservice-banners/04a95042008a3ccea55a387de114092b8a732f72_1796802047.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "advertismentTitle":"پارتنرشیپ-لیو"
+    },
+    {
+      "id":"3",
+      "advertisementImage":"https://dkstatics-public.digikala.com/digikala-adservice-banners/0b1a21f64c99eea1dbee2d2181f2c23d0ea90d78_1796801952.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "advertismentTitle":"پارتنرشیپ-کاسپین"
+    },
+    {
+      "id":"4",
+      "advertisementImage":"https://dkstatics-public.digikala.com/digikala-adservice-banners/fafac01e17ffa1fa24bad5be457595174cc42b93_1796801840.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "advertismentTitle":"پارتنرشیپ-چرم مشهد"
+    },
+    {
+      "id":"5",
+      "advertisementImage":"https://dkstatics-public.digikala.com/digikala-adservice-banners/48e1404d33d09f4bbd4edb29d2879a1746462f57_1796801767.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "advertismentTitle":"پارتنرشیپ-میدسل"
+    },
+    {
+      "id":"6",
+      "advertisementImage":"https://dkstatics-public.digikala.com/digikala-adservice-banners/bea9fbf002a3753ea826054a867f1f2e4ad4077f_1796801689.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "advertismentTitle":"پارتنرشیپ-کیتینو"
+    },
+    {
+      "id":"7",
+      "advertisementImage":"https://dkstatics-public.digikala.com/digikala-adservice-banners/b5e9adf34c80ecf9ca9632d9d6bc6aee9e3eec9c_1796800884.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "advertismentTitle":"پارتنرشیپ-هوم پلاس"
+    },
+    {
+      "id":"8",
+      "advertisementImage":"https://dkstatics-public.digikala.com/digikala-adservice-banners/000232397e1fb8b57dccdae0b7758d2e3ca1d45c_1796801615.jpg?x-oss-process=image/quality,q_80/format,webp",
+      "advertismentTitle":"پارتنرشیپ-رکسونا"
+    }
   ]
 }
