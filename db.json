@@ -940,5 +940,143 @@
       "oldPrice":2596000,
       "discount":40
     }
+  ],
+  "digikalaServices":[
+    {
+      "id":"1",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/5a4e833a565248113ee8353ccbb1f838aaf05d12_1796132748.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"طلا و نقره دیجیتال",
+      "description":null,
+      "digikalaTeamService":true,
+      "digikalaSpecificServices":false
+    },
+    {
+      "id":"2",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/d2c00d299b5a47f6b522f235e3fca23f41d63499_1796132861.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"دیجی‌استایل",
+      "description":null,
+      "digikalaTeamService":true,
+      "digikalaSpecificServices":false
+    },
+    {
+      "id":"3",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/8b4e7e4b1a71de90b559cf65736eb9bf8d9ed6ab_1796471261.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"تا ۳۰۰ میلیون وام فوری",
+      "description":null,
+      "digikalaTeamService":false,
+      "digikalaSpecificServices":true
+    },
+    {
+      "id":"4",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/e802db13b89c9e1b9b8f91de88861e84145bb802_1796716214.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"تحویل ۳ ساعته",
+      "description":null,
+      "digikalaTeamService":false,
+      "digikalaSpecificServices":true
+    },
+    {
+      "id":"5",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/abfb8cb2f72dcd71bd7463b23f3f6cb0ed0a7a41_1796132837.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"سوپرمارکت",
+      "description":null,
+      "digikalaTeamService":false,
+      "digikalaSpecificServices":true
+    },
+    {
+      "id":"6",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/06cdc3dcdb372ec168d513ccf5f0166c0690fc25_1797065715.jpg?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"وسایل یلدا",
+      "description":null,
+      "digikalaTeamService":false,
+      "digikalaSpecificServices":true
+    },
+    {
+      "id":"7",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/a01229372571d1005f6ffc06bed6488775dcf11b_1791289021.jpg?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"ورزش در خانه",
+      "description":null,
+      "digikalaTeamService":false,
+      "digikalaSpecificServices":true
+    },
+    {
+      "id":"8",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/f434e6ef41a505736e7673375e201d8dca357085_1796132786.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"دریافت اعتبار و وام",
+      "description":null,
+      "digikalaTeamService":true,
+      "digikalaSpecificServices":false
+    },
+    {
+      "id":"9",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/c4adca1015215c5318ca6f6fb89102aa24a0e480_1796157553.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"آیفون با ۲۷ میلیون تخفیف!",
+      "description":null,
+      "digikalaTeamService":false,
+      "digikalaSpecificServices":true
+    },
+    {
+      "id":"10",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/a4649c251df5130d70df274683434006fd8e45ee_1791101066.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"بازار",
+      "description":null,
+      "digikalaTeamService":false,
+      "digikalaSpecificServices":true
+    },
+    {
+      "id":"11",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/90c00fca89e03d02b1ce1975945f31e1bc2bea49_1778407356.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"دیجی‌کالا سرویس",
+      "description":"خدمات تخصصی، نصب و تعمیر در محل؛ سریع و مطمئن با پشتیبانی دیجی‌کالا سرویس",
+      "digikalaTeamService":true,
+      "digikalaSpecificServices":true
+    },
+    {
+      "id":"12",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/74a5ac2c42df40e2b9e9a1f7ef2fbb87a8f13cad_1796133294.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"اشتراک پلاس",
+      "description":null,
+      "digikalaTeamService":true,
+      "digikalaSpecificServices":false
+    },
+    {
+      "id":"13",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/f0909d6eae7ee548665693cfbe823b078cf70ede_1786811818.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"در دیجی‌کالا بفروش",
+      "description":"با فروش در دیجی‌کالا، کسب و کارتان را به میلیون‌ها خریدار معرفی کنید!",
+      "digikalaTeamService":true,
+      "digikalaSpecificServices":false
+    },
+    {
+      "id":"14",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/329707595e5f96a150ba945f8addc4f89a169c97_1771937703.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"دیجی‌کالا مهر",
+      "description":"همه چیز برای این روزا",
+      "digikalaTeamService":true,
+      "digikalaSpecificServices":false
+    },
+    {
+      "id":"15",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/1c4d561bc4265d58276a82e4469da6426dcbea32_1760874026.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"همکاری در فروش دیجی کالا",
+      "description":"کسب درآمد از همکاری در فروش محصولات دیجی‌کالا از طریق تولید محتوا",
+      "digikalaTeamService":true,
+      "digikalaSpecificServices":false
+    },
+    {
+      "id":"16",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/5a0f696a3c982cd3820e8bd037298f030d94334d_1771938061.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"دیجی‌کالا بیزینس",
+      "description":"پلتفرم اختصاصی فروش عُمده موبایل و کالای دیجیتال",
+      "digikalaTeamService":true,
+      "digikalaSpecificServices":false
+    },
+    {
+      "id":"17",
+      "serviceImage":"https://dkstatics-public.digikala.com/digikala-bellatrix/c1ef1dc1b1a193f48e33a920f7f0c5e4dc5840bc_1785139639.jpg?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "serviceTitle":"فیدیبو",
+      "description":"خرید کتاب و دانلود کتاب الکترونیک",
+      "digikalaTeamService":true,
+      "digikalaSpecificServices":false
+    }
   ]
 }

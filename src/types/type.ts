@@ -26,3 +26,11 @@ export interface Products{
     oldPrice:number;
     discount:number;
 }
+export interface DigikalaServicesType{
+    id:string;
+    serviceImage:string;
+    serviceTitle:string;
+    description:string|null;
+    digikalaTeamService:boolean;
+    digikalaSpecificServices:boolean;
+}
