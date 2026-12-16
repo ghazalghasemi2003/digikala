@@ -1294,5 +1294,87 @@
       "discount":70,
       "rating":4.3
     }
+  ],
+  "phoneCase":[
+    {
+      "id":"1",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/7adcb725c7b5f0e256134c3696fe9a740878768d_1797095869.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کاور بادیگارد مدل Hammer مناسب برای گوشی موبایل آنر 600 Lite",
+      "oldPrice":790000,
+      "discount":0,
+      "rating":null
+    },
+    {
+      "id":"2",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/2ea87e660caf72433a2504484789157d92d8a2eb_1796927020.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کاور بادیگارد مدل Flex مناسب برای گوشی موبایل شیائومی Redmi Note 17 Pro Max",
+      "oldPrice":950000,
+      "discount":0,
+      "rating":null
+    },
+    {
+      "id":"3",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/08936b58cb1342fc4ba1a9e00dc3714c81ad39e8_1796825189.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کاور موکولو مدل XUNDD مناسب برای گوشی موبایل موتورولا Edge 60 / Edge 60 Fusion",
+      "oldPrice":980000,
+      "discount":0,
+      "rating":null
+    },
+    {
+      "id":"4",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/3fe972e1cd40ca6dc7befcb0f653a2da164b7a10_1796872791.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کاور بادیگارد مدل Ventra مناسب برای گوشی موبایل شیائومی Redmi Note 17 Pro 5G",
+      "oldPrice":1250000,
+      "discount":0,
+      "rating":null
+    },
+    {
+      "id":"5",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/32fa2f9e249d006995d5c6d6cfeb365310a02a1a_1796872951.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کاور بادیگارد مدل Ventra مناسب برای گوشی موبایل شیائومی Poco F9 Ultra",
+      "oldPrice":1250000,
+      "discount":0,
+      "rating":null
+    },
+    {
+      "id":"6",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/4fc4f2366c2df3277bdea62cd10f9266775cdde6_1796726217.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کاور موکولو مدل XUNDD مناسب برای گوشی موبایل شیائومی Redmi Note 17 Pro Max",
+      "oldPrice":1150000,
+      "discount":36,
+      "rating":null
+    },
+    {
+      "id":"7",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/f4a13b9b79eeae334a3340158050e20f178d977e_1796726715.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کاور موکولو مدل XUNDD مناسب برای گوشی موبایل شیائومی Redmi Note 17 4G / Redmi Note17 5G",
+      "oldPrice":1150000,
+      "discount":36,
+      "rating":null
+    },
+    {
+      "id":"8",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/0d6eb8db023230db88dd24f80a3cc1a2920a5822_1796663267.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کاور موکولو مدل XUNDD مناسب برای گوشی موبایل شیائومی Redmi 17 4G / Redmi17 5G",
+      "oldPrice":1150000,
+      "discount":36,
+      "rating":null
+    },
+    {
+      "id":"9",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/cbea28ea4422ed048a6d681d727fb3b1b5d465b0_1796873197.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کاور بادیگارد مدل Ventra مناسب برای گوشی موبایل سامسونگ Galaxy S23 FE",
+      "oldPrice":1150000,
+      "discount":0,
+      "rating":null
+    },
+    {
+      "id":"10",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/72c53ac89a61d3c42e2a5bc4ae90e0194ea5be48_1796304248.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کاور مدل SILIC ORG مناسب برای گوشی موبایل شیائومی Redmi Note 17 pro",
+      "oldPrice":850000,
+      "discount":0,
+      "rating":null
+    }
   ]
 }
