@@ -1,3 +1,4 @@
+import DeliverNow from "../DeliverNow/DeliverNow";
 import DigikalaServices from "../DigikalaServices/DigikalaServices";
 import FirstAdvertisment from "../FirstAdvertisment/FirstAdvertisment";
 import Header from "../Header/Header";
@@ -14,6 +15,7 @@ const App = () => {
         <DigikalaServices/>
         <WonderFulProductsSwiper/>
         <FirstAdvertisment/>
+        <DeliverNow/>
         <SecondAdvertisment/>
         <VitaminsProducts/>
     </> );

@@ -1212,5 +1212,87 @@
       "discount":70,
       "rating":4.3
     }
+  ],
+  "deliveryNow":[
+    {
+      "id":"1",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/5f9215aa5c6dfe4cc999d77f07e3fd632ce8d5cc_1781708285.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"قرص منیزیم پلاس آیزن و ب6 مگامگ سمر طب درمان بسته 60 عددی",
+      "oldPrice":946000,
+      "discount":66,
+      "rating":4.3
+    },
+    {
+      "id":"2",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/d78814ec9f011d38cd86f612fc68fa1a9bd8ce07_1779541612.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کپسول ویتامین ای 200 واحد یوروویتال بسته 60 عددی",
+      "oldPrice":770000,
+      "discount":54,
+      "rating":4.5
+    },
+    {
+      "id":"3",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/229ac29f70b71cc0033e8dc534ae79bb0afad7b5_1760278246.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"قرص منیزیم بیس گلایسینات مگامگ 400 سمر طب درمان بسته 60 عددی",
+      "oldPrice":1320000,
+      "discount":69,
+      "rating":4.1
+    },
+    {
+      "id":"4",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/2a873c8e97e91a06ec5b67fc16e2950502791ba1_1753526374.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کپسول زینک، ویتامین سی و هیستیدین یوروویتال - 395 میلی گرم بسته 60 عددی",
+      "oldPrice":770000,
+      "discount":60,
+      "rating":4.4
+    },
+    {
+      "id":"5",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/c20f8846572b6eeb4578a9d7ae8ba81a5bedec4e_1753526244.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کپسول ویتامین ب 12 یوروویتال - 1000میلی گرم بسته 60 عددی",
+      "oldPrice":660000,
+      "discount":63,
+      "rating":4.5
+    },
+    {
+      "id":"6",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/eaccf524b086ae725d0d307b139f4fffd6ed9dc0_1753526039.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"ساشه منیزیم بیس گلایسینات یوروویتال - 150 میلی گرم بسته 14 عددی",
+      "oldPrice":1045000,
+      "discount":70,
+      "rating":4.2
+    },
+    {
+      "id":"7",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/44333947d3739476a1c024428155ed1e667bb3f4_1753255193.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کپسول مولتی ویتامین بانوان یوروویتال بسته 60 عددی",
+      "oldPrice":1322200,
+      "discount":56,
+      "rating":4.5
+    },
+    {
+      "id":"8",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/51ad7a81266b87e2327121fca5ca06961c45f8a9_1749458518.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کپسول منیزیم پلاس د3 و کا2 یوروویتال بسته 60 عددی",
+      "oldPrice":1584000,
+      "discount":68,
+      "rating":4.5
+    },
+    {
+      "id":"9",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/d1e6d31999f12077331dbc42ada3c05b8833e3bd_1746027139.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کپسول مگنیفورت هولیستیکا 2 بسته 32 عددی",
+      "oldPrice":1725800,
+      "discount":62,
+      "rating":4.6
+    },
+    {
+      "id":"10",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/ce3d5b34be2bddc327ee2d51074fa05059a04a56_1742387807.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"قرص جوشان ال آرژنین 1000 میلی گرم یوروویتال بسته 20 عددی",
+      "oldPrice":264000,
+      "discount":70,
+      "rating":4.3
+    }
   ]
 }
