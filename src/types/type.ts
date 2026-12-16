@@ -25,6 +25,7 @@ export interface Products{
     productTitle:string;
     oldPrice:number;
     discount:number;
+    rating:number|null;
 }
 export interface DigikalaServicesType{
     id:string;

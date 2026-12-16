@@ -3,6 +3,7 @@ import FirstAdvertisment from "../FirstAdvertisment/FirstAdvertisment";
 import Header from "../Header/Header";
 import HomePageBanner from "../HomePageBanner/HomePageBanner";
 import SecondAdvertisment from "../SecondAdvertisment/SecondAdvertisment";
+import VitaminsProducts from "../VitaminsProducts/VitaminsProducts";
 import WonderFulProductsSwiper from "../WonderFulProductsSwiper/WonderFulProductsSwiper";
 
 const App = () => {
@@ -14,6 +15,7 @@ const App = () => {
         <WonderFulProductsSwiper/>
         <FirstAdvertisment/>
         <SecondAdvertisment/>
+        <VitaminsProducts/>
     </> );
 }
  

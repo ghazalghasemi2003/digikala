@@ -875,70 +875,80 @@
       "productImage":"https://dkstatics-public.digikala.com/digikala-products/684ca3df0058b518c667e5d2964b4419bfcbb3f3_1785050958.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
       "productTitle":"ماشین لباسشویی 12 کیلوگرم اتوماتیک دوو مدل DW-T1223",
       "oldPrice":99000000,
-      "discount":32
+      "discount":32,
+      "rating":null
     },
     {
       "id":"2",
       "productImage":"https://dkstatics-public.digikala.com/digikala-products/5411bdb760d1835d9732afb5a809c29955f41750_1677063287.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
       "productTitle":"کارواش فورد مدل FPWE F2.1",
       "oldPrice":34963300,
-      "discount":33
+      "discount":33,
+      "rating":null
     },
     {
       "id":"3",
       "productImage":"https://dkstatics-public.digikala.com/digikala-products/8ff4890bd81f75b02895e1e117d0c8d2228042a2_1724167365.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
       "productTitle":"کارواش وی تولز مدل VT1508",
       "oldPrice":26126000,
-      "discount":33
+      "discount":33,
+      "rating":null
     },
     {
       "id":"4",
       "productImage":"https://dkstatics-public.digikala.com/digikala-products/09508a2004926ab6ba5c1e7598e5428ac52ff729_1787419336.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
       "productTitle":"ساندبار بی‌سیم شیائومی مدل 2.0ch",
       "oldPrice":13200000,
-      "discount":38
+      "discount":38,
+      "rating":null
     },
     {
       "id":"5",
       "productImage":"https://dkstatics-public.digikala.com/digikala-products/7e265f737588dcfbef05fd06744ee0fe319c0b1c_1795173648.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
       "productTitle":"دریل پیچ گوشتی شارژی براشلس10 میلیمتری 24 ولت طرح ماکیتا مدل 2109  مجموعه 28 عددی",
       "oldPrice":20000000,
-      "discount":59
+      "discount":59,
+      "rating":null
     },
     {
       "id":"6",
       "productImage":"https://dkstatics-public.digikala.com/digikala-products/f77f04c1042f1d921ab90e8a533370734c03b083_1794230234.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
       "productTitle":"نیم بوت مردانه کروماکی مدل KM351",
       "oldPrice":7000000,
-      "discount":58
+      "discount":58,
+      "rating":null
     },
     {
       "id":"7",
       "productImage":"https://dkstatics-public.digikala.com/digikala-products/73c92850952635a94f2055aea2341195d1f15876_1790962665.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
       "productTitle":"کارواش برقی ۲۸۰ بار ۳۸۰۰ وات با موتور دینامی دلیکس کد BS3800W با حداکثر دبی ۱۰ لیتر در دقیقه دارای دیمر جهت تنظیم فشار",
       "oldPrice":49683290,
-      "discount":55
+      "discount":55,
+      "rating":null
     },
     {
       "id":"8",
       "productImage":"https://dkstatics-public.digikala.com/digikala-products/a7a58a66ab8d33de340a4d301cc0ca6dc49aa9db_1754243586.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
       "productTitle":"دریل بتن کن رونیکس کد 2701 ",
       "oldPrice":20980000,
-      "discount":36
+      "discount":36,
+      "rating":null
     },
     {
       "id":"9",
       "productImage":"https://dkstatics-public.digikala.com/digikala-products/6df82626780f13e0f26865f444980dac98fc8962_1794824909.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
       "productTitle":"روغن موتور خودرو توتال انرژی مدل Quartz 9000 Future FGC 5W-30 SP حجم 4 لیتر",
       "oldPrice":16500000,
-      "discount":34
+      "discount":34,
+      "rating":null
     },
     {
       "id":"10",
       "productImage":"https://dkstatics-public.digikala.com/digikala-products/bcee69702ef89092ca1c474353624668a5c021b9_1781099313.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
       "productTitle":"محلول خوراکی لیکلاژ - 40 میلی لیتر بسته 10 عددی",
       "oldPrice":2596000,
-      "discount":40
+      "discount":40,
+      "rating":null
     }
   ],
   "digikalaServices":[
@@ -1119,6 +1129,88 @@
       "id":"8",
       "advertisementImage":"https://dkstatics-public.digikala.com/digikala-adservice-banners/000232397e1fb8b57dccdae0b7758d2e3ca1d45c_1796801615.jpg?x-oss-process=image/quality,q_80/format,webp",
       "advertismentTitle":"پارتنرشیپ-رکسونا"
+    }
+  ],
+  "vitaminProducts":[
+    {
+      "id":"1",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/5f9215aa5c6dfe4cc999d77f07e3fd632ce8d5cc_1781708285.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"قرص منیزیم پلاس آیزن و ب6 مگامگ سمر طب درمان بسته 60 عددی",
+      "oldPrice":946000,
+      "discount":66,
+      "rating":4.3
+    },
+    {
+      "id":"2",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/d78814ec9f011d38cd86f612fc68fa1a9bd8ce07_1779541612.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کپسول ویتامین ای 200 واحد یوروویتال بسته 60 عددی",
+      "oldPrice":770000,
+      "discount":54,
+      "rating":4.5
+    },
+    {
+      "id":"3",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/229ac29f70b71cc0033e8dc534ae79bb0afad7b5_1760278246.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"قرص منیزیم بیس گلایسینات مگامگ 400 سمر طب درمان بسته 60 عددی",
+      "oldPrice":1320000,
+      "discount":69,
+      "rating":4.1
+    },
+    {
+      "id":"4",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/2a873c8e97e91a06ec5b67fc16e2950502791ba1_1753526374.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کپسول زینک، ویتامین سی و هیستیدین یوروویتال - 395 میلی گرم بسته 60 عددی",
+      "oldPrice":770000,
+      "discount":60,
+      "rating":4.4
+    },
+    {
+      "id":"5",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/c20f8846572b6eeb4578a9d7ae8ba81a5bedec4e_1753526244.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کپسول ویتامین ب 12 یوروویتال - 1000میلی گرم بسته 60 عددی",
+      "oldPrice":660000,
+      "discount":63,
+      "rating":4.5
+    },
+    {
+      "id":"6",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/eaccf524b086ae725d0d307b139f4fffd6ed9dc0_1753526039.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"ساشه منیزیم بیس گلایسینات یوروویتال - 150 میلی گرم بسته 14 عددی",
+      "oldPrice":1045000,
+      "discount":70,
+      "rating":4.2
+    },
+    {
+      "id":"7",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/44333947d3739476a1c024428155ed1e667bb3f4_1753255193.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کپسول مولتی ویتامین بانوان یوروویتال بسته 60 عددی",
+      "oldPrice":1322200,
+      "discount":56,
+      "rating":4.5
+    },
+    {
+      "id":"8",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/51ad7a81266b87e2327121fca5ca06961c45f8a9_1749458518.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کپسول منیزیم پلاس د3 و کا2 یوروویتال بسته 60 عددی",
+      "oldPrice":1584000,
+      "discount":68,
+      "rating":4.5
+    },
+    {
+      "id":"9",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/d1e6d31999f12077331dbc42ada3c05b8833e3bd_1746027139.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"کپسول مگنیفورت هولیستیکا 2 بسته 32 عددی",
+      "oldPrice":1725800,
+      "discount":62,
+      "rating":4.6
+    },
+    {
+      "id":"10",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/ce3d5b34be2bddc327ee2d51074fa05059a04a56_1742387807.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80",
+      "productTitle":"قرص جوشان ال آرژنین 1000 میلی گرم یوروویتال بسته 20 عددی",
+      "oldPrice":264000,
+      "discount":70,
+      "rating":4.3
     }
   ]
 }

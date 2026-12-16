@@ -47,7 +47,7 @@ const WonderFulProductsSwiper = () => {
                 className="mySwiper w-full rounded-lg h-full">
                     {productsData.map(product=>{
                         return <SwiperSlide key={product.id} className="h-full! w-full bg-white">
-                            <ProductCard image={product.productImage} title={product.productTitle} oldprice={product.oldPrice} discount={product.discount}/>
+                            <ProductCard image={product.productImage} title={product.productTitle} oldprice={product.oldPrice} discount={product.discount} rating={product.rating}/>
                         </SwiperSlide>
                     })}
                 </Swiper>

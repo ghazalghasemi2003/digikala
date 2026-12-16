@@ -1,13 +1,25 @@
+import { Star } from "lucide-react";
+
 interface ProductType{
     image:string;
     title:string;
     oldprice:number;
     discount:number;
+    rating:number|null;
 }
-const ProductCard = ({image,title,oldprice,discount}:ProductType) => {
+const ProductCard = ({image,title,oldprice,discount,rating}:ProductType) => {
     return ( 
         <div className="w-full h-full flex flex-col cursor-pointer">
-            <img src={image} alt={title} />
+            <div className="w-full relative">
+                <img src={image} alt={title} />
+                {rating!==null
+                    ?<div className="flex items-center gap-1 px-1 py-0.5 border w-fit border-gray-200 rounded-full text-xs absolute bottom-0 right-0 lg:font-bold">
+                        <Star size={10} color="#ffbf00"/>
+                        <span>{rating}</span>
+                    </div>
+                    :null
+                }
+            </div>
             <div className="flex flex-col gap-4 px-2">
                 <h3 className="line-clamp-2 text-xs font-bold leading-6 h-12">{title}</h3>
                 <div className="flex flex-col gap-1">
