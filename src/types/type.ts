@@ -40,3 +40,8 @@ export interface DigikalaAdvertisments{
     advertisementImage:string;
     advertismentTitle:string;
 }
+export interface FavroriteBrands{
+    id:string;
+    image:string;
+    title:string;
+}

@@ -1376,5 +1376,107 @@
       "discount":0,
       "rating":null
     }
+  ],
+  "favoriteBrands":[
+    {
+      "id":"1",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/1c319cd6051ec1a47cc228b1caf70a9d10442408_1792323916.jpg?x-oss-process=image/format,webp",
+      "title":"باربیکن"
+    },
+    {
+      "id":"2",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/cdc8996877b2cc6707762657f86913d19cba1862_1792320727.jpg?x-oss-process=image/format,webp",
+      "title":"گلرنگ"
+    },
+    {
+      "id":"3",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/9f5727fd7c13dc4b10c879a1865d77bc1fb333ce_1705308969.jpg?x-oss-process=image/format,webp",
+      "title":"چرم مشهد"
+    },
+    {
+      "id":"4",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/c3138f79599a9ea00463fbc4412895fab80e4826_1792313756.jpg?x-oss-process=image/format,webp",
+      "title":"کاسپین"
+    },
+    {
+      "id":"5",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/5a10ae95eb42fc96906c8062563b28062668d418_1722238640.png?x-oss-process=image/format,webp",
+      "title":"چینی زرین ایران"
+    },
+    {
+      "id":"6",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/3e0100126c0bccc9cbb02aa6f869eac6c1240027_1607154301.jpg?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80/format,webp",
+      "title":"مدوپد"
+    },
+    {
+      "id":"7",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/42c8d8239e3ab8b96f8fc074c500145145272ba2_1792323042.jpg?x-oss-process=image/format,webp",
+      "title":"سافتلن"
+    },
+    {
+      "id":"8",
+      "image":"https://dkstatics-public.digikala.com/digikala-adservice-banners/a4ff497f24b1315b93f6ca9f040069c367d83aac_1781790676.jpg?x-oss-process=image/format,webp",
+      "title":"مایا ماهک"
+    },
+    {
+      "id":"9",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/bfa8c60878097f09d3e628b257df11b6d14523c4_1792309708.jpg?x-oss-process=image/format,webp",
+      "title":"میگل"
+    },
+    {
+      "id":"10",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/af664f0bcf9bc412b741c618e6e52fc2d090198f_1619269008.png?x-oss-process=image/format,webp",
+      "title":"هوآوی"
+    },
+    {
+      "id":"11",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/e44886020b773202d6d431e2fef2f3bd8bd3bc7f_1737817444.jpg?x-oss-process=image/format,webp",
+      "title":"یوروویتال"
+    },
+    {
+      "id":"12",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/1313.png?x-oss-process=image/format,webp",
+      "title":"لافارر"
+    },
+    {
+      "id":"13",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/2994.png?x-oss-process=image//format,webp",
+      "title":"شیائومی"
+    },
+    {
+      "id":"14",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/3972.png?x-oss-process=image/format,webp",
+      "title":"مای"
+    },
+    {
+      "id":"15",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/3960.jpg?x-oss-process=image/format,webp",
+      "title":"سامسونگ"
+    },
+    {
+      "id":"16",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/87dcb454f4d8df28bd2f8fd902f0f27b5fb1fac4_1666761801.jpg?x-oss-process=image/format,webp",
+      "title":"اکتیو"
+    },
+    {
+      "id":"17",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/0aa221d9b8cc70f975494bbd7331713a0cedc386_1792314805.jpg?x-oss-process=image/format,webp",
+      "title":"نوین چرم"
+    },
+    {
+      "id":"18",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/2f84cb94305b6291026abc04557f59a32027a57c_1792322129.jpg?x-oss-process=image/format,webp",
+      "title":"کلاژن گلد"
+    },
+    {
+      "id":"19",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/efb14accdad9be1b2176aa0317c8bbac43733831_1609325767.png?x-oss-process=image/format,webp",
+      "title":"ویتالیر"
+    },
+    {
+      "id":"20",
+      "image":"https://dkstatics-public.digikala.com/digikala-brands/71e70b9c6758495efb835129419ce5fca92350ef_1792321826.jpg?x-oss-process=image/format,webp",
+      "title":"میلی"
+    }
   ]
 }
