@@ -1,3 +1,4 @@
+import BestSelling from "../BestSelling/BestSelling";
 import DeliverNow from "../DeliverNow/DeliverNow";
 import DigikalaServices from "../DigikalaServices/DigikalaServices";
 import FavoriteBrands from "../FavoriteBrands/FavoriteBrands";
@@ -22,6 +23,7 @@ const App = () => {
         <VitaminsProducts/>
         <PhoneCase/>
         <FavoriteBrands/>
+        <BestSelling/>
     </> );
 }
  

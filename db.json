@@ -1478,5 +1478,67 @@
       "image":"https://dkstatics-public.digikala.com/digikala-brands/71e70b9c6758495efb835129419ce5fca92350ef_1792321826.jpg?x-oss-process=image/format,webp",
       "title":"میلی"
     }
+  ],
+  "bestselling":[
+    {
+      "id":"1",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productDescription":"کپسول مگنیفورت هولیستیکا بسته 32 عددی"
+    },
+    {
+      "id":"2",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productDescription":"قرص ویتامین D3-1000 واحدی  بسته 60 عددی"
+    },
+    {
+      "id":"3",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productDescription":"ریمل حجم دهنده کالیستا مدل Extend Volume"
+    },
+    {
+      "id":"4",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productDescription":"کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر"
+    },
+    {
+      "id":"5",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/9d2f1dbce14414b9c17025b20acfcb1abf7f9f99_1651483015.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productDescription":"کپسول ژلاتینی امگا 3 یوروویتال بسته 30 عددی"
+    },
+    {
+      "id":"6",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productDescription":"فلوئید ضدآفتاب بی‌رنگ مای SPF50 مدل Smart Defense مناسب انواع پوست، حجم 50 میلی‌لیتر"
+    },
+    {
+      "id":"7",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/08acaea3517670639a05726a408765a885d02a3c_1785509482.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productDescription":"ژل شست‌وشوی صورت ویتالیر مدل اکتیویت مناسب برای پوست چرب و مختلط حجم 200 میلی‌لیتر"
+    },
+    {
+      "id":"8",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productDescription":"هدفون بلوتوثی انکر مدل SoundCore R50i A3949 بدون قابلیت نویز کنسلینگ، درگاه شارژ USB Type-C، دارای فناوری AI-Enhanced Calls برای کاهش نویز و بهبود مکالمات، مقاوم در برابر رطوبت و عرق"
+    },
+    {
+      "id":"9",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/c3ac47d789d5634545f8459fe4b80510ef828910_1603012616.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productDescription":"مکمل تقویت مو، پوست و ناخن اروند فارمد مدل فولیکوژن حاوی فولیک اسید و ویتامین D3 بسته 60 عددی ضد ریزش مو و حفظ استحکام پوست"
+    },
+    {
+      "id":"10",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productDescription":"گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت"
+    },
+    {
+      "id":"11",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/bbde703b381162c8471c8bcb47bf77553d379045_1754252367.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productDescription":"اسپری آبرسان صورت و بدن ویتالیر مدل Hydravit مناسب برای انواع پوست حجم 75 میلی لیتر"
+    },
+    {
+      "id":"12",
+      "productImage":"https://dkstatics-public.digikala.com/digikala-products/5d387cbdfe2669781648d0925c7b2b6dd7765c88_1622368155.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80/format,webp",
+      "productDescription":"سافت ژل امگا ۳ ۱۰۰۰ میلی گرمی نکستایل ویتامینز بسته 60 عددی"
+    }
   ]
 }

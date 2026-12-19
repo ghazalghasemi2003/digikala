@@ -45,3 +45,8 @@ export interface FavroriteBrands{
     image:string;
     title:string;
 }
+export interface BestSellingProducts{
+    id:string;
+    productImage:string;
+    productDescription:string;
+}
