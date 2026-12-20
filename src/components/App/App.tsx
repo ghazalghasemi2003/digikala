@@ -4,6 +4,7 @@ import DeliverNow from "../DeliverNow/DeliverNow";
 import DigikalaServices from "../DigikalaServices/DigikalaServices";
 import FavoriteBrands from "../FavoriteBrands/FavoriteBrands";
 import FirstAdvertisment from "../FirstAdvertisment/FirstAdvertisment";
+import Footer from "../Footer/Footer";
 import Header from "../Header/Header";
 import HomePageBanner from "../HomePageBanner/HomePageBanner";
 import PhoneCase from "../PhoneCase/PhoneCase";
@@ -26,6 +27,7 @@ const App = () => {
         <PhoneCase/>
         <FavoriteBrands/>
         <BestSelling/>
+        <Footer/>
     </> );
 }
  

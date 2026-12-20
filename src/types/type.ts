@@ -14,7 +14,7 @@ export interface desktopMenu{
     icon:string;
     subMenu:{id:string;title:string;items:{id:string;title:string}[]}[]
 }
-export interface HomePageBanner{
+export interface HomePageBannerType{
     id:string;
     bannerTitle:string;
     image:string;
@@ -49,4 +49,9 @@ export interface BestSellingProducts{
     id:string;
     productImage:string;
     productDescription:string;
+}
+export interface FooterNavigation{
+    id:string;
+    title:string;
+    links:{id:string;title:string}[]
 }
