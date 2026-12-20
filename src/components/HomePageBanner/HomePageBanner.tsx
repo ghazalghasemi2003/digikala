@@ -1,13 +1,13 @@
 import { Swiper, SwiperSlide } from "swiper/react";
 import useFetchData from "../../hooks/useFetchData";
-import type { HomePageBanner } from "../../types/type";
+import type { HomePageBannerType } from "../../types/type";
 import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import 'swiper/css'
 import 'swiper/css/pagination'
 import 'swiper/css/navigation'
 const HomePageBanner = () => {
-    const {data:desktopBannerData}=useFetchData<HomePageBanner>("homePageDesktopBanner")
-    const {data:mobileBannerData}=useFetchData<HomePageBanner>("homePageMobileBanner")
+    const {data:desktopBannerData}=useFetchData<HomePageBannerType>("homePageDesktopBanner")
+    const {data:mobileBannerData}=useFetchData<HomePageBannerType>("homePageMobileBanner")
     return ( 
     <section className="max-w-410 mx-auto">
         <div className="w-full h-45 lg:hidden">
