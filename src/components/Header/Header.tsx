@@ -1,14 +1,14 @@
 import { Bell, ChevronLeft, LogIn, MapPin, Search, ShoppingCart } from "lucide-react";
 import useFetchData from "../../hooks/useFetchData";
 import "swiper/css";
-import digikalaSvg from "../../assets/typography.svg";
+// import digikalaSvg from "../../assets/typography.svg";
 import digikalaLogo from "../../assets/digikalaLogo.svg";
 import type {
   desktopMenu,
   desktopNavigation,
   mobileMenuItem,
 } from "../../types/type";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 const Header = () => {
   const { data: mobileMenu } = useFetchData<mobileMenuItem>("mobileMenu");
   const { data: desktopNavigation } =
@@ -26,29 +26,29 @@ const Header = () => {
     setSubMenuId(id);
   };
 
-  const [navigation,setNavigation]=useState(true)
-  let lastScrollY=window.scrollY
-  console.log("lastScrollY",lastScrollY);
+  // const [navigation,setNavigation]=useState(true)
+  // let lastScrollY=window.scrollY
+  // console.log("lastScrollY",lastScrollY);
   
-  const handleNavigation=()=>{
-    let currentScrollY=window.scrollY
-    if(currentScrollY>150){
-      if(currentScrollY>lastScrollY){
-        setNavigation(false)
-      }else{
-        setNavigation(true)
-      }
-    }else{
-      setNavigation(true)
-    }
-    lastScrollY=currentScrollY
-  }
-  useEffect(()=>{
-    window.addEventListener("scroll",handleNavigation)
-    return ()=>{
-      window.removeEventListener("scroll",handleNavigation)
-    }
-  },[])
+  // const handleNavigation=()=>{
+  //   let currentScrollY=window.scrollY
+  //   if(currentScrollY>150){
+  //     if(currentScrollY>lastScrollY){
+  //       setNavigation(false)
+  //     }else{
+  //       setNavigation(true)
+  //     }
+  //   }else{
+  //     setNavigation(true)
+  //   }
+  //   lastScrollY=currentScrollY
+  // }
+  // useEffect(()=>{
+  //   window.addEventListener("scroll",handleNavigation)
+  //   return ()=>{
+  //     window.removeEventListener("scroll",handleNavigation)
+  //   }
+  // },[])
   const subMenu = desktopMenu[subMenuId]?.subMenu ?? [];
 
   const columns = [
@@ -69,7 +69,7 @@ const Header = () => {
         {/* mobile menu start */}
         <div className="flex flex-col gap-4 py-2 lg:hidden">
           <div className="w-full relative">
-            <div className="w-full h-full flex items-center gap-1.5 *:shrink-0 overflow-auto">
+            <div className="w-full h-full flex items-center gap-1.5 *:shrink-0 overflow-auto scrollbar-hide">
               {mobileMenu.map((elem) => {
                 return (
                   <div
@@ -88,17 +88,12 @@ const Header = () => {
               <img className="h-full " src={mobileMenu[0]?.image} alt="" />
             </div>
           </div>
-          <div className="flex items-center justify-between gap-4">
-            <div className="bg-white p-2 rounded-full flex items-center justify-between shadow w-full">
-              <div className="flex items-center gap-4">
-                <span>
+          <div className="flex items-center justify-between gap-4 text-sm">
+            <label className="bg-white w-full rounded-full flex items-center justify-between shadow p-2">
+              <span>
                   <Search className="text-gray-400" />
                 </span>
-                <span className="flex items-center gap-1 text-gray-400">
-                  جستجو در
-                  <img className="w-15" src={digikalaSvg} alt="" />
-                </span>
-              </div>
+              <input type="text" placeholder="جستجو " className="w-full outline-none"/>
               <div className="w-6 h-6">
                 <svg viewBox="0 0 1024 1024">
                   <path
@@ -107,7 +102,7 @@ const Header = () => {
                   />
                 </svg>
               </div>
-            </div>
+            </label>
             <div className="bg-white p-2 rounded-full w-10 h-full shadow">
               <svg viewBox="0 0 1024 1024">
                 <path
@@ -159,7 +154,7 @@ const Header = () => {
               </div>
             </div>
           </div>
-          <div className={`flex items-center justify-between transition-all duration-300 ${navigation?"h-9":"h-0 opacity-0 overflow-hidden"}`}>
+          <div className={`flex items-center justify-between`}>
             <nav className="flex items-center">
               <div
                 onMouseEnter={handleMenuVisible}
